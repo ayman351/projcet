@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Results</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="styles.css" rel="stylesheet">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary sticky-top">
+    <div class="container">
+        <a class="navbar-brand" href="index.html"><i class="fas fa-graduation-cap me-2"></i>Research Study</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav me-auto">
+                <li class="nav-item"><a class="nav-link" href="index.html"><i class="fas fa-home me-1"></i>Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="page1-abstract.html"><i class="fas fa-file-alt me-1"></i>Abstract</a></li>
+                <li class="nav-item"><a class="nav-link active" href="page5-results.html"><i class="fas fa-chart-line me-1"></i>Results</a></li>
+                <li class="nav-item"><a class="nav-link" href="complete-research.html"><i class="fas fa-book-open me-1"></i>Full Research</a></li>
+            </ul>
+            <div class="d-flex gap-2">
+                <a href="page4-methods.html" class="btn btn-outline-light btn-sm"><i class="fas fa-arrow-left me-1"></i> Previous</a>
+                <a href="complete-research.html#case" class="btn btn-light btn-sm">Next <i class="fas fa-arrow-right ms-1"></i></a>
+            </div>
+        </div>
+    </div>
+</nav>
+
+<div class="container my-5">
+    <div class="card p-4">
+        <h2>Chapter 4: Results</h2>
+        
+        <h3><i class="fas fa-users text-info me-2"></i>4.1 Patient Flow</h3>
+        <div class="text-center my-4">
+            <div class="mb-3">
+                <div class="badge bg-secondary p-3 fs-5">
+                    <i class="fas fa-users fa-2x d-block mb-2"></i>
+                    Screened: 156
+                </div>
+            </div>
+            <div class="mb-2"><i class="fas fa-arrow-down fa-2x text-muted"></i></div>
+            <div class="mb-3">
+                <div class="badge bg-info p-3 fs-5">
+                    <i class="fas fa-user-check fa-2x d-block mb-2"></i>
+                    Randomized: 120
+                </div>
+            </div>
+            <div class="row justify-content-center mb-3">
+                <div class="col-md-5">
+                    <div class="badge bg-primary p-3 w-100">
+                        <i class="fas fa-utensils fa-2x d-block mb-2"></i>
+                        MKD: 60 → 44
+                    </div>
+                </div>
+                <div class="col-md-5">
+                    <div class="badge bg-danger p-3 w-100">
+                        <i class="fas fa-pills fa-2x d-block mb-2"></i>
+                        Control: 60 → 44
+                    </div>
+                </div>
+            </div>
+            <p class="text-muted"><i class="fas fa-info-circle me-1"></i>Attrition: 26.7% overall</p>
+        </div>
+        
+        <h3 class="mt-3">4.2 Baseline Characteristics</h3>
+        <p>Groups well-matched: Age 28.4±12.3 vs 29.1±11.8, 58% vs 55% male, seizure frequency 12.6±8.4 vs 13.1±9.2/month. No significant differences (all p>0.05).</p>
+        
+        <h3 class="mt-3">4.3 Primary Outcome</h3>
+        <div class="row">
+            <div class="col-md-6">
+                <div class="stat-box">
+                    <h3>43.3%</h3>
+                    <p>MKD: ≥50% Seizure Reduction</p>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="stat-box">
+                    <h3>5.0%</h3>
+                    <p>Control: ≥50% Reduction</p>
+                </div>
+            </div>
+        </div>
+        <p class="text-center mt-3"><strong>p<0.001 | RR=8.66 (95% CI: 3.12-24.03)</strong></p>
+        
+        <h3 class="mt-4">4.4 Secondary Outcomes</h3>
+        <table class="table table-bordered">
+            <thead class="table-primary">
+                <tr><th>Outcome</th><th>MKD</th><th>Control</th><th>P-value</th></tr>
+            </thead>
+            <tbody>
+                <tr><td>Seizure-free</td><td>11.7% (7/60)</td><td>0%</td><td>0.006</td></tr>
+                <tr><td>≥75% reduction</td><td>25.0%</td><td>1.7%</td><td><0.001</td></tr>
+                <tr><td>β-HB (mmol/L)</td><td>2.84±1.12</td><td>0.14±0.06</td><td><0.001</td></tr>
+                <tr><td>QOL change</td><td>+14.3±6.8</td><td>+2.1±4.2</td><td><0.001</td></tr>
+                <tr><td>Weight change (kg)</td><td>-4.2±3.1</td><td>-0.8±2.2</td><td><0.001</td></tr>
+            </tbody>
+        </table>
+        
+        <h3 class="mt-3">4.5 Safety</h3>
+        <p><strong>Adverse Events (MKD):</strong> GI symptoms 23.3% (mild), fatigue 15%, dyslipidemia 11.7%. All mild, no serious AEs. No withdrawals due to safety concerns.</p>
+    </div>
+    
+    <a href="complete-research.html#case" class="btn btn-primary btn-lg mt-3">View Case Study →</a>
+</div>
+
+<footer class="bg-dark text-white py-4 mt-5">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-4 text-center text-md-start mb-3 mb-md-0">
+                <h5><i class="fas fa-hospital me-2"></i>Sana'a University Hospital</h5>
+                <p class="mb-0 small">Clinical Research Department</p>
+                <p class="mb-0 small mt-2"><i class="fas fa-university me-2"></i>Sana'a University</p>
+            </div>
+            <div class="col-md-4 text-center mb-3 mb-md-0">
+                <p class="mb-1"><i class="fas fa-code me-2"></i>Website Developed by</p>
+                <p class="mb-0"><strong>Ayman Ibrahim Al-Talbi</strong></p>
+                <p class="mb-0 small text-muted">أيمن إبراهيم التالبي</p>
+            </div>
+            <div class="col-md-4 text-center text-md-end">
+                <p class="mb-2"><i class="fas fa-envelope me-2"></i>research@sanaa-hospital.ye</p>
+                <p class="mb-0 small">© 2023 Sana'a University</p>
+                <p class="mb-0 small">All Rights Reserved</p>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
